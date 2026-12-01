@@ -14,9 +14,7 @@ socket, the agent reads, analyzes, and acts — then a Christmas greeting.
 - `beats/` — the 9 beat stills (beat01-09-v3-swap.jpg). Slide title is
   plain, bold, up top; no film title. Footer is solid, following the iBest
   example: village edge shadow on top, solid beige below, left "What is
-  MCP" (bold), right "White Capsule Service".
-- `clips/` — action clips, beats 1-6 (game-style, static camera).
-- `drafts/` — superseded first 5-beat cut (white-capsule-film-beats1-5.mp4).
+  MCP" (bold), right "White Capsule Service". these are approved, and be treated as canonicals and must-used.
 - `music/` — background music asset (TBD).
 
 ## Status (2026-12-01)
