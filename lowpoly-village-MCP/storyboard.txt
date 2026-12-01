@@ -1,0 +1,88 @@
+# White Capsule — "What is MCP?" storyboard (v3, 9 beats)
+# Voice: Aria. Total ~73s narration + 2s fade-in lead (~75s).
+# Status: DRAFT. Timestamps are estimated from narration length (~140 wpm);
+# refine after VO is recorded.
+# Stills: reel-beats/beat01-09-v3-swap.jpg (720x900).
+# Proposed pill changes (B1/B4/B5) are in the narration script but NOT yet
+# applied to the stills. Beats 5-6 action clips are stale (show API tags);
+# beats 7-9 clips not yet made. Background music: TBD.
+
+## Beat 1 — 0:02-0:11 (9s)
+Visual: Isometric low-poly village, every door locked. The agent stands
+  outside and can't get in.
+Caption (on screen): Title "What is MCP?" / subtitle "Let agents into your
+  product KB — the universal socket" / pill "Agents are smart — but the door
+  to your product data is locked." [PILL CHANGE PROPOSED; still shows
+  "but every door is locked."]
+Narration: Agents are smart — but the door to your product data is locked.
+  They can think, but they can't get in.
+
+## Beat 2 — 0:11-0:18 (7s)
+Visual: No MCP — a human copies, pastes, and moves data by hand between the
+  houses. Papers flying. Yellow tag "PASTE TO AGENTS".
+Caption: pill "Without MCP: only humans copy, paste, and move data." +
+  yellow tag "PASTE TO AGENTS".
+Narration: Without MCP, there's only one way in: a human copies, pastes,
+  and moves the data by hand.
+
+## Beat 3 — 0:18-0:27 (9s)
+Visual: MCP arrives — the red MCP hub appears in the village center, the
+  universal socket.
+Caption: pill "MCP arrives — the agents' universal socket."
+Narration: Then MCP arrives — one universal socket for agents. Not a
+  separate key for every door, but one standard way in.
+
+## Beat 4 — 0:27-0:36 (9s)
+Visual: A system plugs into MCP — the door opens, the agent walks straight in.
+Caption: pill "Connect to MCP — and the door opens." [PILL CHANGE PROPOSED;
+  still shows "Plug a system in — and the door opens."]
+Narration: Connect to MCP — and the door opens. One connection, and the
+  agent walks straight in — no copying, no retyping, no waiting.
+
+## Beat 5 — 0:36-0:45 (9s)
+Visual: Behind MCP — the four houses (PROD SPECS, DATA SHEET, SDK
+  QUICK-STARTS, REF DESIGNS) each open up through their connector.
+Caption: pill "Behind MCP: each system opens up." [PILL CHANGE PROPOSED;
+  still shows "each system's API."] + 4 dark "connector" tags.
+Narration: Behind MCP, each system opens up through its connector — product
+  specs, data sheets, SDK quick-starts, reference designs — all within reach.
+
+## Beat 6 — 0:45-0:49 (4s)
+Visual: The agent reads — data flows back from the houses to the agent.
+  Blue "① READ" tag.
+Caption: pill "① Read: the data flows back to agents." + blue "① READ" tag.
+Narration: First, the agent reads — and the data flows back.
+
+## Beat 7 — 0:49-0:56 (7s)
+Visual: The agent analyzes — spec data against the reference framework,
+  pulling out the key points. Tags "① READ ✓" / "② ANALYZE".
+Caption: pill "② Analyze: agents pull out the key points." + bottom tags
+  "① READ ✓" / "② ANALYZE".
+Narration: Then, the agent analyzes the spec data against the reference
+  framework — pulling out the key points.
+
+## Beat 8 — 0:56-1:07 (11s)
+Visual: The agent acts — experimenting in the sandbox, benchmarking the
+  data. Green tag "✓ EXPERIMENT". Bottom tags "① READ ✓" / "② ANALYZE ✓" /
+  "③ ACT".
+Caption: pill "③ Act: agents do the work directly." + green "✓ EXPERIMENT"
+  + bottom tags "① READ ✓" / "② ANALYZE ✓" / "③ ACT".
+Narration: And then, the agent acts — experimenting in the sandbox,
+  benchmarking the data, doing the work directly. With MCP, agents get in —
+  and get things done.
+
+## Beat 9 — 1:07-1:13 (6s)
+Visual: Greeting card — clean low-poly village, 4 houses, villagers waving.
+  No title, no tags, no MCP hub. Greeting text floats in the sky, no box.
+Caption: "Merry Christmas / from / White Capsule Service" (floating).
+Narration: We at White Capsule Service wish you and family a very merry
+  Christmas.
+
+## Assets in this repo
+- storyboard.txt — this file
+- pilot/narration-v3-script.md — full narration script (Aria)
+- reel-beats/beat01-09-v3-swap.jpg — beat stills (720x900)
+- pilot/media-generation-film-v3-beat1-6-game-0-*.mp4 — action clips, beats 1-6
+  (beats 5-6 stale: show API tags; beats 7-9 clips not yet made)
+- pilot/white-capsule-film-beats1-5.mp4 — superseded first 5-beat cut
+- music/ — background music asset (TBD)
