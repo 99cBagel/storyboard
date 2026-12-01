@@ -11,7 +11,9 @@ socket, the agent reads, analyzes, and acts — then a Christmas greeting.
 
 - `storyboard.txt` — all 9 beats: timestamp, visual, caption, narration.
 - `narration-script.md` — full narration script (Aria).
-- `beats/` — the 9 beat stills (beat01-09-v3-swap.jpg).
+- `beats/` — the 9 beat stills. Beats 1-8 are PNG (beat01-08-v3-swap.png)
+  with a transparent footer zone; beat 9 is JPG (beat09-v3-swap.jpg).
+  Slide title is plain, bold, up top; no film title; no footer zone.
 - `clips/` — action clips, beats 1-6 (game-style, static camera).
 - `drafts/` — superseded first 5-beat cut (white-capsule-film-beats1-5.mp4).
 - `music/` — background music asset (TBD).
